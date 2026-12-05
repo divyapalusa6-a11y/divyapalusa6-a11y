@@ -1,5 +1,5 @@
 
-![Divya Palusa - Aspiring Software Developer](./Divya Palusa_ideas Into Impact.png)
+![Divya Palusa - Aspiring Software Developer](./Divya Palusa_Ideas Into Impact.png)
 
 
 # Hi there! 👋 I'm Divya
