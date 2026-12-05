@@ -28,12 +28,9 @@ I enjoy turning ideas into practical solutions and exploring how technology can 
 - **Weather Report** – A React application that displays real-time weather information using external APIs.
 - **Task List** – A full-stack application built with React and Flask, featuring task management and API integration.
 - **Adagrams** – A Python word game that uses dictionaries, loops, and problem-solving logic.
-- **Group Fansite** – A Muggle's Guide to Hogwarts – A collaborative web development project inspired by the Harry Potter universe, featuring themed galleries and creative page designs.
-   
+- **Group Fansite** – A Muggle's Guide to Hogwarts – A collaborative web development project inspired by the Harry Potter universe, featuring themed galleries and creative page designs.  
 -**Solar System API** – A collaborative backend project that provides planetary information through RESTful API endpoints and database integration. 
-
 -**Swap Meet** – A community-focused application designed to help users exchange and discover items. 
-
 -**Viewing Party** – A collaborative application that brings people together to discover and enjoy movies and shows. 
 
 ## 🌱 My Interests
