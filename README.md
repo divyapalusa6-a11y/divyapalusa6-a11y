@@ -1,3 +1,7 @@
+
+![Divya - Aspiring Software Developer](./github-banner.png)
+
+
 # Hi there! 👋 I'm Divya
 
 ### Aspiring Software Developer | Ada Developers Academy Student |C-26
