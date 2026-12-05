@@ -1,5 +1,5 @@
 
-![Divya Palusa - Aspiring Software Developer](./github-banner.png)
+![Divya Palusa - Aspiring Software Developer](./banner image.png)
 
 
 # Hi there! 👋 I'm Divya
