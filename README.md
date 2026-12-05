@@ -1,7 +1,4 @@
 
-![Divya Palusa - Aspiring Software Developer](./Divya Palusa_ Ideas Into Impact.png)
-
-
 # Hi there! 👋 I'm Divya
 
 ### Aspiring Software Developer | Ada Developers Academy Student |C-26
